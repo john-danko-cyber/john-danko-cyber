@@ -30,7 +30,8 @@ Cybersecurity graduate based in Greater Philadelphia pursuing an SOC Analyst rol
 │   ├── <a href="https://github.com/john-danko-cyber/phishing-alert-triage">phishing-alert-triage</a>                       # Phishing playbook, ticket escalation
 │   ├── <a href="https://github.com/john-danko-cyber/incident-response-journal">incident-response-journal</a>                   # Full journal, links all 6 labs
 │   ├── <a href="https://github.com/john-danko-cyber/cybersecurity-framework-incident-response">cybersecurity-framework-incident-response</a>   # NIST CSF, ICMP flood
-│   └── <a href="https://github.com/john-danko-cyber/access-control-incident-investigation">access-control-incident-investigation</a>       # Unauthorized payroll payment
+│   ├── <a href="https://github.com/john-danko-cyber/access-control-incident-investigation">access-control-incident-investigation</a>       # Unauthorized payroll payment
+│   └── <a href="https://github.com/john-danko-cyber/Billing-Account-Threat-Hunt">Billing-Account-Threat-Hunt</a>                 # Defender KQL threat hunt, compromised billing account
 ├── <b>Network Traffic Analysis</b>
 │   ├── <a href="https://github.com/john-danko-cyber/wireshark-packet-analysis">wireshark-packet-analysis</a>                   # Wireshark display filters
 │   ├── <a href="https://github.com/john-danko-cyber/suricata-alerts-and-logs">suricata-alerts-and-logs</a>                    # Suricata rules, fast.log + eve.json
