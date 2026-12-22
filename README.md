@@ -31,7 +31,8 @@ Cybersecurity graduate based in Greater Philadelphia pursuing an SOC Analyst rol
 │   ├── <a href="https://github.com/john-danko-cyber/cybersecurity-framework-incident-response">cybersecurity-framework-incident-response</a>   # NIST CSF, ICMP flood
 │   ├── <a href="https://github.com/john-danko-cyber/access-control-incident-investigation">access-control-incident-investigation</a>       # Unauthorized payroll payment
 │   ├── <a href="https://github.com/john-danko-cyber/Billing-Account-Threat-Hunt">Billing-Account-Threat-Hunt</a>                 # Defender KQL threat hunt, compromised billing account
-│   └── <a href="https://github.com/john-danko-cyber/Broken-Guardrail-Threat-Hunt">Broken-Guardrail-Threat-Hunt</a>                # Cyber Range KQL threat hunt, Azure AD + AI guardrail bypass
+│   ├── <a href="https://github.com/john-danko-cyber/Broken-Guardrail-Threat-Hunt">Broken-Guardrail-Threat-Hunt</a>                # Cyber Range KQL threat hunt, Azure AD + AI guardrail bypass
+│   └── <a href="https://github.com/john-danko-cyber/Advanced-Honey-Pot-Live-Breach">Advanced-Honey-Pot-Live-Breach</a>              # Cyber Range honeypot, Windows VM and MySQL exposed to the internet
 ├── <b>Network Traffic Analysis</b>
 │   ├── <a href="https://github.com/john-danko-cyber/wireshark-packet-analysis">wireshark-packet-analysis</a>                   # Wireshark display filters
 │   ├── <a href="https://github.com/john-danko-cyber/suricata-alerts-and-logs">suricata-alerts-and-logs</a>                    # Suricata rules, fast.log + eve.json
